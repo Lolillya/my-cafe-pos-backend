@@ -1,0 +1,6 @@
+@my_cafe_pos_backend_HostAddress = http://localhost:5126
+
+GET {{my_cafe_pos_backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
